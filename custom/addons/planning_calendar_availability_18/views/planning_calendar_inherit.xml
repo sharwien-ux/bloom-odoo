@@ -1,0 +1,15 @@
+<odoo>
+  <record id="planning_slot_calendar_availability" model="ir.ui.view">
+    <field name="name">planning.slot.calendar.availability</field>
+    <field name="model">planning.slot</field>
+    <field name="inherit_id" ref="planning.planning_view_calendar"/>
+    <field name="arch" type="xml">
+      <xpath expr="//calendar" position="attributes">
+        <!-- standard fields already exist; we only add our hint -->
+        <attribute name="resource_field">employee_id</attribute>
+        <!-- optional: set a dense slot for nicer shading grid -->
+        <attribute name="slot_duration">00:30:00</attribute>
+      </xpath>
+    </field>
+  </record>
+</odoo>
